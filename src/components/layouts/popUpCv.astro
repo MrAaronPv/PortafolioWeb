@@ -1,6 +1,6 @@
 ---
 const documentUrl =
-  "https://portafolio-web-richard-ponce.vercel.app/docs/CV_RichardAaronPonceVillarroel.docx";
+  "https://portafolio-web-richard-ponce.vercel.app/docs/RichardAaronPonceVillarroel_CV.pdf";
 
 const officeViewerUrl = `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(documentUrl)}`;
 ---
@@ -11,9 +11,7 @@ const officeViewerUrl = `https://view.officeapps.live.com/op/embed.aspx?src=${en
   aria-label="Vista previa de currículum"
 >
   <div class="flex h-full flex-col">
-    <header
-      class="flex items-center justify-between border-b border-[#0E0E0E] px-5 py-4"
-    >
+    <header class="flex items-center justify-between border-b border-[#0E0E0E] px-5 py-4">
       <h2 class="text-xs font-bold uppercase text-[#C8C8B0]">
         Currículum vitae - Richard Aaron Ponce Villarroel
       </h2>
@@ -31,7 +29,8 @@ const officeViewerUrl = `https://view.officeapps.live.com/op/embed.aspx?src=${en
     <iframe
       src={officeViewerUrl}
       title="Currículum de Richard Aaron Ponce Villarroel"
-      class="min-h-0 flex-1 bg-white"></iframe>
+      class="min-h-0 flex-1 bg-white"
+    ></iframe>
   </div>
 </dialog>
 

@@ -4,22 +4,16 @@ import AboutIcon from "../../assets/imagenes/myavatar.png";
 
 <section
   id="about"
-  class="flex min-h-[calc(100svh-4rem)] items-center px-6 py-12 lg:px-16 border-b border-white/10"
+  class="flex min-h-[calc(100svh-4rem)] items-center px-6 py-12 lg:px-16 border-b border-white/10 mx-auto max-w-400"
 >
-  <div
-    class="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-16 lg:grid-cols-2"
-  >
+  <div class="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-16 lg:grid-cols-2">
     <!-- Información -->
     <div class="flex flex-col gap-6">
-      <span
-        class="w-fit border border-[#59C2FF]/20 bg-[#59C2FF]/5 px-4 py-2 text-sm font-bold uppercase tracking-widest text-[#59C2FF]"
-      >
+      <span class="w-fit border border-[#59C2FF]/20 bg-[#59C2FF]/5 px-4 py-2 text-sm font-bold uppercase tracking-widest text-[#59C2FF]">
         Acerca de mí
       </span>
 
-      <h1
-        class="font-bold leading-[1.1] text-[#E5E2E1] text-[clamp(2.2rem,5vw,3.8rem)]"
-      >
+      <h1 class="font-bold leading-[1.1] text-[#E5E2E1] text-[clamp(2.2rem,5vw,3.8rem)]">
         Richard Aaron
         <br />
         <span class="text-[#47AFAA]"> Ponce Villarroel </span>
@@ -29,9 +23,7 @@ import AboutIcon from "../../assets/imagenes/myavatar.png";
         FullStack Junior Developer / Diseñador UI/UX
       </h2>
 
-      <p
-        class="max-w-[65ch] leading-relaxed text-[#BBCCB0] text-[clamp(.95rem,1vw,1.1rem)]"
-      >
+      <p class="leading-relaxed text-[#BBCCB0] text-[clamp(.95rem,1vw,1.1rem)]">
         FullStack Developer enfocado en crear aplicaciones modernas, interfaces
         responsivas y soluciones escalables combinando diseño UI/UX, FrontEnd
         interactivo y tecnologías BackEnd he usado React, Astro, TailwindCSS y
@@ -46,30 +38,24 @@ import AboutIcon from "../../assets/imagenes/myavatar.png";
         >
           <span class="relative z-10">Ver archivo</span>
 
-          <span
-            class="absolute inset-y-0 right-0 w-0 bg-[#59C2FF] transition-all duration-500 ease-in-out group-hover:left-0 group-hover:w-full"
-          ></span>
+          <span class="absolute inset-y-0 right-0 w-0 bg-[#59C2FF] transition-all duration-500 ease-in-out group-hover:left-0 group-hover:w-full"></span>
         </button>
 
         <a
-          href="/docs/CV_RichardAaronPonceVillarroel.docx"
-          download="CV_RichardAaronPonceVillarroel.docx"
+          href="/docs/RichardAaronPonceVillarroel_CV.pdf"
+          download="RichardAaronPonceVillarroel_CV.pdf"
           class="px-8 py-4 group relative flex h-12 items-center justify-center overflow-hidden border border-[#59C2FF] text-xs uppercase tracking-[0.2em] text-[#59C2FF] transition-colors duration-500 ease-in-out hover:text-[#201F1F]"
         >
           <span class="relative z-10">Descargar CV</span>
 
-          <span
-            class="absolute inset-y-0 right-0 w-0 bg-[#59C2FF] transition-all duration-500 ease-in-out group-hover:left-0 group-hover:w-full"
-          ></span>
+          <span class="absolute inset-y-0 right-0 w-0 bg-[#59C2FF] transition-all duration-500 ease-in-out group-hover:left-0 group-hover:w-full"></span>
         </a>
       </div>
     </div>
 
     <!-- Imagen -->
-    <div class="flex justify-center lg:justify-end">
-      <div
-        class="relative aspect-square w-[clamp(280px,35vw,520px)] overflow-hidden border-10 border-[#201F1F] bg-[#201F1F] shadow-[0_0_10px_rgba(89,194,255,0.4)]"
-      >
+    <div class="hidden justify-center lg:flex lg:justify-end">
+      <div class="relative aspect-square w-[clamp(280px,35vw,520px)] overflow-hidden border-10 border-[#201F1F] bg-[#201F1F] shadow-[0_0_10px_rgba(89,194,255,0.4)]">
         <img
           src={AboutIcon.src}
           alt="Richard Aaron"
